@@ -1,0 +1,4 @@
+# python_version 3.12
+pytest==8.3.5
+pytest-xdist==3.6.1
+-e git+ssh://git@github.com/xmos/test_support.git@e9c9e4fa278f85feb9c505040ff27b108d5565f2#egg=test_support
